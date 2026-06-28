@@ -2,6 +2,4 @@ services:
   speedtest:
     build: .
     image: speedtest
-    # Параметры запуска: URL тяжёлого файла и число запросов.
-    # Меняйте здесь или переопределяйте через `docker compose run`.
     command: ["https://speed.cloudflare.com/__down?bytes=10000000", "-n", "10"]
