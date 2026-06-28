@@ -1,0 +1,5 @@
+data.txt
+README.md
+.git
+__pycache__/
+*.pyc
